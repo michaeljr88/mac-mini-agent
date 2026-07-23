@@ -1,34 +1,22 @@
 ---
-description: Load foundational context about the steer codebase — architecture, apps, skills, and key patterns
+allowed-tools: Bash, Read
+description: Load context for a new agent session by analyzing codebase structure, documentation and README
 ---
 
-# Purpose
+# Prime
 
-Understand the steer monorepo: a macOS automation framework with four apps (steer, drive, listen, direct) that give AI agents full control of a Mac via GUI and terminal automation.
+Run the commands under the `Execute` section to gather information about the project, and then review the files listed under `Read` to understand the project's purpose and functionality then `Report` your findings.
 
-## Workflow
+## Execute
+- `git ls-files`
 
-1. Read project overview and task runner:
-   - READ `README.md`
-   - READ `justfile`
+## Read
+- README.md
+- ai_docs/cc_hooks_docs.md
+- ai_docs/uv-single-file-scripts.md
+- ai_docs/anthropic_custom_slash_commands.md
+- ai_docs/anthropic_docs_subagents.md
 
-2. Read each app's config:
-   - READ `apps/steer/Package.swift`
-   - READ `apps/drive/pyproject.toml`
-   - READ `apps/listen/pyproject.toml`
-   - READ `apps/direct/pyproject.toml`
+## Report
 
-3. Read the agent skills and prompts:
-   - READ `.claude/skills/steer/SKILL.md`
-   - READ `.claude/skills/drive/SKILL.md`
-   - READ `.claude/agents/listen-drive-and-steer-system-prompt.md`
-   - READ `.claude/commands/listen-drive-and-steer-user-prompt.md`
-
-4. Read entry points and agent launch config:
-   - READ `apps/steer/Sources/steer/Steer.swift`
-   - READ `apps/drive/main.py`
-   - READ `apps/listen/main.py`
-   - READ `apps/listen/justfile`
-   - READ `apps/direct/main.py`
-
-5. Summarize: purpose, architecture (4 apps), stack (Swift + Python), key patterns (observe-act-verify, sentinel protocol, job YAML tracking, element IDs), and how the pieces connect
+- Provide a summary of your understanding of the project

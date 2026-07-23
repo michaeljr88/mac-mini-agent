@@ -1,0 +1,10 @@
+[
+  {
+    "session_id": "95c306d3-2b9e-4bd9-955a-56bec049ec74",
+    "transcript_path": "/Users/michaelfostonjr/.claude/projects/-Users-michaelfostonjr-Downloads-gmail-mac-mini-agent/95c306d3-2b9e-4bd9-955a-56bec049ec74.jsonl",
+    "cwd": "/Users/michaelfostonjr/Downloads/gmail/mac-mini-agent",
+    "hook_event_name": "SessionStart",
+    "source": "startup",
+    "model": "deepseek-v4-pro[1m]"
+  }
+]

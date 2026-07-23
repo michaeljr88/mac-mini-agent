@@ -1,0 +1,11 @@
+[
+  {
+    "session_id": "95c306d3-2b9e-4bd9-955a-56bec049ec74",
+    "transcript_path": "/Users/michaelfostonjr/.claude/projects/-Users-michaelfostonjr-Downloads-gmail-mac-mini-agent/95c306d3-2b9e-4bd9-955a-56bec049ec74.jsonl",
+    "cwd": "/Users/michaelfostonjr/Downloads/gmail/mac-mini-agent",
+    "prompt_id": "60976a5d-0b0f-43e1-8ef3-bdfdefc20f4d",
+    "permission_mode": "bypassPermissions",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "/listen-drive-and-steer-user-prompt Use steer to open Safari, navigate to example.com, take a screenshot with 'steer see', read the page text with 'steer ocr --screen 0', then use Calendar.app to add a test event for tomorrow at 2pm called 'E2E Test Complete'. Report what you accomplished."
+  }
+]

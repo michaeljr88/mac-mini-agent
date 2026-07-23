@@ -1,0 +1,20 @@
+[
+  {
+    "session_id": "95c306d3-2b9e-4bd9-955a-56bec049ec74",
+    "transcript_path": "/Users/michaelfostonjr/.claude/projects/-Users-michaelfostonjr-Downloads-gmail-mac-mini-agent/95c306d3-2b9e-4bd9-955a-56bec049ec74.jsonl",
+    "cwd": "/Users/michaelfostonjr/Downloads/gmail/mac-mini-agent",
+    "prompt_id": "60976a5d-0b0f-43e1-8ef3-bdfdefc20f4d",
+    "permission_mode": "bypassPermissions",
+    "agent_id": "ab3c21562a487ae23",
+    "agent_type": "",
+    "effort": {
+      "level": "max"
+    },
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false,
+    "agent_transcript_path": "/Users/michaelfostonjr/.claude/projects/-Users-michaelfostonjr-Downloads-gmail-mac-mini-agent/95c306d3-2b9e-4bd9-955a-56bec049ec74/subagents/agent-ab3c21562a487ae23.jsonl",
+    "last_assistant_message": "commit and push this",
+    "background_tasks": [],
+    "session_crons": []
+  }
+]

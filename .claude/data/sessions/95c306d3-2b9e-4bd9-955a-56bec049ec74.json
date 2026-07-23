@@ -1,0 +1,7 @@
+{
+  "session_id": "95c306d3-2b9e-4bd9-955a-56bec049ec74",
+  "prompts": [
+    "/listen-drive-and-steer-user-prompt Use steer to open Safari, navigate to example.com, take a screenshot with 'steer see', read the page text with 'steer ocr --screen 0', then use Calendar.app to add a test event for tomorrow at 2pm called 'E2E Test Complete'. Report what you accomplished."
+  ],
+  "agent_name": "Axiom"
+}
